@@ -6,104 +6,152 @@
 <title>Kissfish · Конфиденциальность · Privacy</title>
 <style>
 body{margin:0 auto;padding:20px 18px 48px;max-width:680px;background:#f4fcff;color:#0c3a70;font:18px/1.5 system-ui,sans-serif}
-h1{font-size:28px;line-height:1.2;margin:28px 0 8px}
+article,.text{display:flow-root}
+h1{font-size:clamp(22px,7.2vw,28px);line-height:1.2;margin:28px 0 8px}
 h2{font-size:20px;margin:26px 0 4px}
-p{margin:0 0 10px}
+p{margin:0 0 10px;overflow-wrap:anywhere}
 a{color:#0b56a4}
+article,h2{scroll-margin-top:12px}
+h2:target{border-left:4px solid #0b56a4;padding-left:10px}
+.languages,.topics ul{display:flex;flex-wrap:wrap;gap:8px}
+.topics ul{margin:14px 0 0;padding:0;list-style:none}
+.languages a,.topics a,.back{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;padding:6px 14px;border:1px solid #91d0f8;border-radius:22px;background:#fff;font-size:17px;line-height:1.25;text-decoration:none}
+.languages a:hover,.topics a:hover{background:#d9f1ff}
+.back{position:sticky;bottom:14px;float:right;border-color:#fff;background:#0b56a4;color:#fff}
+.back:hover{background:#0c3a70}
+a:focus-visible{outline:3px solid #0c3a70;outline-offset:2px}
 article+article{margin-top:44px;border-top:2px solid #91d0f8}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{nav,.back{display:none}}
 </style>
 </head>
 <body>
-<nav><a href="#ru">Русский</a> · <a href="#en" lang="en">English</a></nav>
+<nav class="languages" aria-label="Язык · Language"><a href="#ru">Русский</a><a href="#en" lang="en">English</a></nav>
 <article id="ru" lang="ru">
 <h1>Kissfish · Политика конфиденциальности</h1>
-<h2>Коротко</h2>
+<nav class="topics" aria-label="Темы">
+<ul>
+<li><a href="#ru-in-short">Коротко</a></li>
+<li><a href="#ru-on-this-device">На устройстве</a></li>
+<li><a href="#ru-game-analytics">Аналитика игры</a></li>
+<li><a href="#ru-icloud">iCloud</a></li>
+<li><a href="#ru-game-center">Game Center</a></li>
+<li><a href="#ru-google-ads">Реклама Google</a></li>
+<li><a href="#ru-purchases-and-apple-statistics">Покупки и статистика Apple</a></li>
+<li><a href="#ru-children-under-13">Дети до 13 лет</a></li>
+<li><a href="#ru-how-to-delete-your-data">Как удалить данные</a></li>
+<li><a href="#ru-changes">Изменения</a></li>
+<li><a href="#ru-questions">Вопросы</a></li>
+</ul>
+</nav>
+<div class="text">
+<h2 id="ru-in-short">Коротко</h2>
 <p>Регистрация в игре не нужна. Сторонней аналитики в ней нет, разрешения на отслеживание она не просит.</p>
 <p>Прогресс хранится на вашем устройстве. Данные получают только Apple и Google, и только из приложения для iPhone. Google показывает рекламу, если вы сами решили посмотреть ролик. «Мы» в этом тексте — разработчик игры, указанный в App Store.</p>
-<h2>На устройстве</h2>
+<h2 id="ru-on-this-device">На устройстве</h2>
 <p>Игра хранит прогресс, начатые партии, настройки, счётчики аналитики, предыдущую копию сохранения и служебные данные iCloud и Game Center.</p>
 <p>Она не запрашивает имя, возраст, почту, контакты, фотографии и геолокацию. Это относится к игрокам любого возраста.</p>
 <p>Веб-версия работает так же, без iCloud, Game Center, покупок и рекламы Google. Сайт, на котором она открыта, может вести свой журнал посещений.</p>
-<h2>Аналитика игры</h2>
+<h2 id="ru-game-analytics">Аналитика игры</h2>
 <p>Попытки, победы, подсказки и дни игры считаются на устройстве. Автоматически эти счётчики никуда не отправляются.</p>
 <p>Отчёт получает только тот, кому вы сами передадите файл. В нём случайный код профиля и счётчики, без имени и дат.</p>
 <p>Чтобы удалить счётчики, откройте в настройках игры «Аналитика игры», затем «Отчёты и данные».</p>
-<h2>iCloud</h2>
+<h2 id="ru-icloud">iCloud</h2>
 <p>Приложение копирует прогресс в вашу личную базу iCloud, чтобы его можно было восстановить на другом устройстве. Туда же попадают призы «Кубка рифа» и идентификатор вашего профиля Game Center, если вы участвуете.</p>
 <p>Мы не видим эту базу. Копирование можно выключить для игры в настройках iCloud на iPhone.</p>
-<h2>Game Center</h2>
+<h2 id="ru-game-center">Game Center</h2>
 <p>Очки отправляются в Apple Game Center только после того, как вы нажмёте «Участвовать». Ваше имя в Game Center, счёт и место увидят другие игроки и мы.</p>
 <p>Мы используем их для таблиц, призов и защиты от нечестных результатов.</p>
 <p>Чтобы прекратить отправку, выйдите из Game Center в настройках iPhone. Прежние результаты Apple хранит по своим правилам.</p>
-<h2>Реклама</h2>
+<h2 id="ru-google-ads">Реклама Google</h2>
 <p>Ролики в приложении для iPhone показывает служба Google AdMob. Игра обращается к ней, только когда вы нажимаете «Смотреть», «+1 сердце за ролик» или «Настройки рекламы».</p>
 <p>Google получает IP-адрес, технические идентификаторы, сведения об устройстве и приложении, данные о показах и нажатиях на рекламу, о сбоях и скорости работы. По IP-адресу можно определить примерный регион. Эти данные нужны для показа и учёта рекламы и защиты от обмана.</p>
 <p>Мы просим у Google только неперсонализированную рекламу, подходящую для любого возраста. Рекламный идентификатор iPhone игра не использует. Прогресс, покупки и профиль Game Center в Google не передаются.</p>
 <p>Где этого требует закон, Google спросит согласие перед первым роликом. Изменить выбор можно в настройках игры: «Конфиденциальность», затем «Настройки рекламы».</p>
 <p>О неподходящей рекламе сообщите через значок на самом ролике или напишите нам. Правила Google: policies.google.com/technologies/partner-sites</p>
-<h2>Покупки и статистика Apple</h2>
+<h2 id="ru-purchases-and-apple-statistics">Покупки и статистика Apple</h2>
 <p>Оплату проводит Apple. Игра узнаёт только цены и список купленных наборов с номерами покупок. Данных вашей карты у нас нет.</p>
 <p>Apple показывает нам общие данные о продажах. Если вы разрешили на iPhone делиться аналитикой с разработчиками, мы также видим сводную статистику и отчёты о сбоях.</p>
-<h2>Дети до 13 лет</h2>
+<h2 id="ru-children-under-13">Дети до 13 лет</h2>
 <p>Игра рассчитана на широкую аудиторию и не создана специально для детей до 13 лет. Мы не собираем данные детей намеренно.</p>
 <p>Если вы родитель и думаете, что ребёнок передал нам личные данные, напишите нам. Мы удалим всё, что хранится у нас.</p>
 <p>Чтобы ребёнок не мог ничего купить, запретите встроенные покупки в «Экранном времени» на iPhone.</p>
-<h2>Как удалить данные</h2>
+<h2 id="ru-how-to-delete-your-data">Как удалить данные</h2>
 <p>Сначала удалите игру со всех своих устройств. Вместе с ней сотрутся данные на устройстве.</p>
 <p>Затем удалите данные игры в хранилище iCloud через настройки iPhone. Если игра ещё установлена, она загрузит копию снова.</p>
 <p>В веб-версии прогресс стирается вместе с данными сайта.</p>
-<h2>Изменения</h2>
+<h2 id="ru-changes">Изменения</h2>
 <p>Если игра начнёт использовать данные иначе, мы сначала обновим этот текст.</p>
 <p>Редакция от 22 декабря 2026 года.</p>
-<h2>Вопросы</h2>
+<h2 id="ru-questions">Вопросы</h2>
 <p>Напишите нам о данных или попросите убрать ваш результат из таблиц рекордов.</p>
 <p>Письма приходят в Gmail. Ваш адрес мы используем, только чтобы ответить и выполнить просьбу.</p>
 <p><a href="mailto:kissfishgames@gmail.com">kissfishgames@gmail.com</a></p>
+<a class="back" href="#ru">↑ К темам</a>
+</div>
 </article>
 <article id="en" lang="en">
 <h1>Kissfish · Privacy Policy</h1>
-<h2>In short</h2>
+<nav class="topics" aria-label="Topics">
+<ul>
+<li><a href="#en-in-short">In short</a></li>
+<li><a href="#en-on-this-device">On this device</a></li>
+<li><a href="#en-game-analytics">Game analytics</a></li>
+<li><a href="#en-icloud">iCloud</a></li>
+<li><a href="#en-game-center">Game Center</a></li>
+<li><a href="#en-google-ads">Google ads</a></li>
+<li><a href="#en-purchases-and-apple-statistics">Purchases and Apple statistics</a></li>
+<li><a href="#en-children-under-13">Children under 13</a></li>
+<li><a href="#en-how-to-delete-your-data">How to delete your data</a></li>
+<li><a href="#en-changes">Changes</a></li>
+<li><a href="#en-questions">Questions</a></li>
+</ul>
+</nav>
+<div class="text">
+<h2 id="en-in-short">In short</h2>
 <p>You don’t need an account to play. It has no third-party analytics and never asks for permission to track you.</p>
 <p>Your progress is stored on your device. Only Apple and Google receive data, and only from the iPhone app. Google shows an ad when you choose to watch a clip. In this text, “we” means the developer named in the App Store.</p>
-<h2>On this device</h2>
+<h2 id="en-on-this-device">On this device</h2>
 <p>The game stores your progress, unfinished games, settings, analytics counters, the previous copy of your save and technical data for iCloud and Game Center.</p>
 <p>It never asks for your name, age, email, contacts, photos or location. This applies to players of any age.</p>
 <p>The web version works the same way, without iCloud, Game Center, purchases or Google ads. The website that hosts it may keep its own visit log.</p>
-<h2>Game analytics</h2>
+<h2 id="en-game-analytics">Game analytics</h2>
 <p>Attempts, wins, hints and days played are counted on your device. These counters are never sent anywhere automatically.</p>
 <p>The report reaches only the people you give the file to. It has a random profile code and counters, with no name or dates.</p>
 <p>To delete the counters, open “Game analytics” in the game settings, then “Reports and data”.</p>
-<h2>iCloud</h2>
+<h2 id="en-icloud">iCloud</h2>
 <p>The app copies your progress to your private iCloud database so you can restore it on another device. If you join the Reef Cup, your prizes and your Game Center profile identifier are stored there too.</p>
 <p>We can’t see this database. You can turn this off for the game in the iCloud settings on your iPhone.</p>
-<h2>Game Center</h2>
+<h2 id="en-game-center">Game Center</h2>
 <p>Scores are sent to Apple Game Center only after you tap “Join the Cup”. Other players and we will see your Game Center name, score and place.</p>
 <p>We use them for leaderboards, prizes and protection against unfair scores.</p>
 <p>To stop sending scores, sign out of Game Center in your iPhone settings. Apple keeps earlier scores under its own rules.</p>
-<h2>Ad</h2>
+<h2 id="en-google-ads">Google ads</h2>
 <p>Clips in the iPhone app come from Google AdMob. The game contacts it only when you tap “Watch”, “+1 heart for a clip” or “Ad choices”.</p>
 <p>Google receives your IP address, technical identifiers, details of your device and the app, ad views and taps, and crash and performance data. An IP address can show your approximate region. This data is used to show and measure ads and to prevent fraud.</p>
 <p>We ask Google only for non-personalized ads suitable for all ages. The game doesn’t use your iPhone’s advertising identifier. Your progress, purchases and Game Center profile are not sent to Google.</p>
 <p>Where the law requires it, Google asks for your consent before the first clip. You can change your choice in the game settings: open “Privacy”, then “Ad choices”.</p>
 <p>To report an unsuitable ad, use the icon on the ad itself or write to us. Google’s rules: policies.google.com/technologies/partner-sites</p>
-<h2>Purchases and Apple statistics</h2>
+<h2 id="en-purchases-and-apple-statistics">Purchases and Apple statistics</h2>
 <p>Apple handles all payments. The game only learns the prices and the list of packs you bought with their purchase numbers. We never get your card details.</p>
 <p>Apple shows us overall sales figures. If you allowed your iPhone to share analytics with app developers, we also see combined statistics and crash reports.</p>
-<h2>Children under 13</h2>
+<h2 id="en-children-under-13">Children under 13</h2>
 <p>The game is made for a general audience and is not directed at children under 13. We do not knowingly collect data from children.</p>
 <p>If you are a parent and think your child has given us personal data, write to us. We will delete everything we hold.</p>
 <p>To stop a child from buying anything, turn off in-app purchases in Screen Time on the iPhone.</p>
-<h2>How to delete your data</h2>
+<h2 id="en-how-to-delete-your-data">How to delete your data</h2>
 <p>First, delete the game from all your devices. This also erases the data on each device.</p>
 <p>Then delete the game’s data from your iCloud storage in the iPhone settings. If the game is still installed, it will upload a copy again.</p>
 <p>In the web version, clearing the website data erases your progress.</p>
-<h2>Changes</h2>
+<h2 id="en-changes">Changes</h2>
 <p>If the game starts to use data differently, we will update this text first.</p>
 <p>Last updated December 22, 2026.</p>
-<h2>Questions</h2>
+<h2 id="en-questions">Questions</h2>
 <p>Write to us about your data or ask us to remove your score from the leaderboards.</p>
 <p>Emails arrive in Gmail. We use your address only to reply and to do what you ask.</p>
 <p><a href="mailto:kissfishgames@gmail.com">kissfishgames@gmail.com</a></p>
+<a class="back" href="#en">↑ All topics</a>
+</div>
 </article>
 </body>
 </html>
